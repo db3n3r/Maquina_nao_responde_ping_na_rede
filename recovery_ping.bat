@@ -1,3 +1,12 @@
+@echo off
+fltmc >nul 2>&1
+if errorlevel 1 (
+    echo Este script precisa de permissao de administrador.
+    echo Clique com o botao direito no arquivo e escolha "Executar como administrador".
+    pause
+    exit /b 1
+)
+echo on
 
 cd \windows\system32
 sc config dnscache start= auto
