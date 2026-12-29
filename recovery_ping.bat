@@ -35,7 +35,7 @@ sc start FDResPub
 
 netsh winsock reset
 
-netsh int ip reset cip.txt
+netsh int ip reset "%TEMP%\cip.txt"
 
 nbstat -RR
 
